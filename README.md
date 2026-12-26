@@ -1,5 +1,7 @@
 # Halftone Image Converter Using Error Diffusion
 
+<img width="1360" height="801" alt="image" src="https://github.com/user-attachments/assets/0f0ab968-9402-43c0-a74c-697a29c6a2ec" />
+
 A MATLAB-based graphical application that converts grayscale and RGB images into black-and-white halftone images using the **Floyd–Steinberg error diffusion algorithm**. The project was developed for the EE409 Digital Image Processing course at Ankara Yıldırım Beyazıt University.
 
 ## Overview
